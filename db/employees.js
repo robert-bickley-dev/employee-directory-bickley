@@ -12,3 +12,7 @@ const employees = [
 ];
 
 export default employees;
+
+export function getEmployee(id) {
+  return employees.find((employee) => employee.id === id);
+}
