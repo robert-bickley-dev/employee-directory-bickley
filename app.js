@@ -9,7 +9,12 @@ app.get("/", (req, res) => {
   res.send("Hello employees!");
 });
 
-app.get("/employee/:id", (req, res) => {
+(app.get("/employees"),
+  (req, res) => {
+    res.send(employees);
+  });
+
+app.get("/employees/:id", (req, res) => {
   const { id } = req.params;
   const employee = getEmployee(id);
 
